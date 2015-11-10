@@ -1,6 +1,6 @@
 Howdy. I use this wiki for random notes.
 
-Apple TV (4th Generation)
+Apple TV (4th generation)
 
 nmap: 
 
